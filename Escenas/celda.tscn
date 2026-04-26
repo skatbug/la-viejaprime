@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://c1aybffvy36la"]
+
+[ext_resource type="Texture2D" uid="uid://cujk1dcyslq2e" path="res://sprite/Equis.png" id="1_nahaa"]
+[ext_resource type="Script" uid="uid://bws7tgokbpre2" path="res://Escenas/celda.gd" id="1_t17ur"]
+[ext_resource type="Texture2D" uid="uid://ctnhvlj2ito5o" path="res://sprite/circulo.png" id="2_t17ur"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_npqup"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tobmk"]
+atlas = ExtResource("2_t17ur")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hi7sx"]
+atlas = ExtResource("1_nahaa")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x5xgk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tobmk")
+}],
+"loop": true,
+"name": &"o",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"tablero",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hi7sx")
+}],
+"loop": true,
+"name": &"x",
+"speed": 5.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=308909773]
+script = ExtResource("1_t17ur")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=125304623]
+shape = SubResource("RectangleShape2D_npqup")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1591888107]
+sprite_frames = SubResource("SpriteFrames_x5xgk")
+animation = &"tablero"

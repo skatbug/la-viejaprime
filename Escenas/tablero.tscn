@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://ckk8dh3budsin"]
+
+[ext_resource type="Texture2D" uid="uid://cnlxk7i6ajjkq" path="res://sprite/tablero.png" id="1_ixfk8"]
+[ext_resource type="Script" uid="uid://bqimpj03bnl7v" path="res://Escenas/tablero.gd" id="1_ufv1q"]
+[ext_resource type="PackedScene" uid="uid://c1aybffvy36la" path="res://Escenas/celda.tscn" id="2_ufv1q"]
+
+[node name="tablero" type="Node2D" unique_id=1864082405]
+script = ExtResource("1_ufv1q")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1516704108]
+texture_filter = 1
+texture = ExtResource("1_ixfk8")
+
+[node name="ContenedordeCeldas" type="Node2D" parent="Sprite2D" unique_id=1323675704]
+position = Vector2(0, 1)
+
+[node name="Celda" parent="Sprite2D/ContenedordeCeldas" unique_id=720594811 instance=ExtResource("2_ufv1q")]
+position = Vector2(-23, -24)
+
+[node name="Celda2" parent="Sprite2D/ContenedordeCeldas" unique_id=1884635003 instance=ExtResource("2_ufv1q")]
+position = Vector2(0, -24)
+
+[node name="Celda3" parent="Sprite2D/ContenedordeCeldas" unique_id=478885037 instance=ExtResource("2_ufv1q")]
+position = Vector2(23, -24)
+
+[node name="Celda4" parent="Sprite2D/ContenedordeCeldas" unique_id=20190833 instance=ExtResource("2_ufv1q")]
+position = Vector2(-23, -1)
+
+[node name="Celda5" parent="Sprite2D/ContenedordeCeldas" unique_id=1822660536 instance=ExtResource("2_ufv1q")]
+position = Vector2(0, -1)
+
+[node name="Celda6" parent="Sprite2D/ContenedordeCeldas" unique_id=733973992 instance=ExtResource("2_ufv1q")]
+position = Vector2(23, -1)
+
+[node name="Celda7" parent="Sprite2D/ContenedordeCeldas" unique_id=140819301 instance=ExtResource("2_ufv1q")]
+position = Vector2(-23, 22)
+
+[node name="Celda8" parent="Sprite2D/ContenedordeCeldas" unique_id=343011238 instance=ExtResource("2_ufv1q")]
+position = Vector2(0, 22)
+
+[node name="Celda9" parent="Sprite2D/ContenedordeCeldas" unique_id=916562598 instance=ExtResource("2_ufv1q")]
+position = Vector2(23, 22)
+
+[node name="Camera2D" type="Camera2D" parent="Sprite2D" unique_id=876331853]
+zoom = Vector2(8, 8)
+metadata/_edit_lock_ = true
